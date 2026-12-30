@@ -1,26 +1,26 @@
 class Inky < Formula
   desc "Transform email templates into email-safe HTML"
   homepage "https://github.com/foundation/inky"
-  version "2.0.0-beta.12"
+  version "2.0.0-beta.13"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.12/inky-aarch64-apple-darwin.tar.gz"
-      sha256 "6fef27708b1c8121a6d293e183d427543010b4837d051aa21d2d222822f013c7"
+      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.13/inky-aarch64-apple-darwin.tar.gz"
+      sha256 "ebd82841b5b29fda21ceb2067f315bf93cdaff860166a6e6c4202d9eba861e37"
     else
-      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.12/inky-x86_64-apple-darwin.tar.gz"
-      sha256 "b9352604285ca9bf45e05b55b2a5f009e81a2ec7552005a2e507530b29b370ee"
+      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.13/inky-x86_64-apple-darwin.tar.gz"
+      sha256 "7f72c89aa670e0caea054ee0b40da4b54a10e7714b75982c8b5c46b902ce4bda"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.12/inky-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d7a703dd43414899ae72d525dbb90efe937cb979a17d1ce845ce579388dd450b"
+      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.13/inky-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "82a57340fd34bf484e584e7418682bdf1a092ae08a778ed0fb50402b27c1e70a"
     else
-      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.12/inky-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d1a8da943c621cc0e60fbf35cab8fb2bd0e39612bc4cfea19fe4c40bec2e75b8"
+      url "https://github.com/foundation/inky/releases/download/v2.0.0-beta.13/inky-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fb5da43e7e2321b6e05278abde734a4b8574a4ec62f3e5c710b862e00bc01e31"
     end
   end
 
